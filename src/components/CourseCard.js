@@ -33,7 +33,6 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     color: "#0f172a",
     marginBottom: 6,
-    textTransform: "capitalize",
   },
   body: {
     fontSize: 14,

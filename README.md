@@ -25,7 +25,7 @@ Môi trường kiểm thử: **Expo Web (`npx expo start --web`)** trên Windows
 | STT | Kịch bản kiểm thử | Kết quả mong đợi | Trạng thái |
 |---|---|---|---|
 | 1 | Mở ứng dụng khi có mạng | Hiện `ActivityIndicator` rồi tải đủ `24/24` học liệu | PASS |
-| 2 | Tìm kiếm từ khóa khớp không phân biệt hoa thường (vd: `QUI`) | Danh sách lọc còn `23/24` mục khớp tiêu đề/mô tả | PASS |
+| 2 | Tìm kiếm từ khóa tiếng Việt không phân biệt hoa thường (vd: `SQLite` hoặc `api`) | Danh sách lọc còn các mục khớp tiêu đề/mô tả | CHƯA THỬ |
 | 3 | Tìm kiếm từ khóa không khớp (vd: `zzzzz123`) | Hiển thị `"Không có kết quả"` (`0/24`) | PASS |
 | 4 | Bấm `Tải lại` khi có mạng | Tải lại thành công `24/24` mục, không lỗi | PASS |
 | 5 | Tắt mạng bấm `Tải lại` rồi bật mạng bấm `Tải lại` | Tắt spinner, hiện lỗi mạng; bật mạng tải lại thành công | CHƯA THỬ |
