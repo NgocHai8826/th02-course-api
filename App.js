@@ -51,7 +51,9 @@ export default function App() {
     return courses.filter(
       (item) =>
         item.title.toLowerCase().includes(q) ||
-        item.body.toLowerCase().includes(q)
+        item.body.toLowerCase().includes(q) ||
+        (item.viTitle && item.viTitle.toLowerCase().includes(q)) ||
+        (item.viBody && item.viBody.toLowerCase().includes(q))
     );
   }, [courses, keyword]);
 

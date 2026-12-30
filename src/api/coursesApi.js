@@ -47,8 +47,10 @@ export async function fetchCourses() {
       const vi = VIETNAMESE_COURSES[index % VIETNAMESE_COURSES.length];
       return {
         id: String(item.id),
-        title: vi ? vi.title : item.title.trim(),
-        body: vi ? vi.body : typeof item.body === "string" ? item.body.trim() : "",
+        title: item.title.trim(),
+        body: typeof item.body === "string" ? item.body.trim() : "",
+        viTitle: vi ? vi.title : "",
+        viBody: vi ? vi.body : "",
       };
     });
 }
